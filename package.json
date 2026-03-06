@@ -1,0 +1,34 @@
+{
+  "name": "openspec-migration",
+  "version": "1.0.4",
+  "type": "module",
+  "description": "Migrate any project to OpenSpec - auto-generates specs from existing codebases",
+  "author": {
+    "name": "VirtualMaestro",
+    "email": "virtualmaestro@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/VirtualMaestro/openspec-migration.git"
+  },
+  "homepage": "https://github.com/VirtualMaestro/openspec-migration#readme",
+  "bugs": {
+    "url": "https://github.com/VirtualMaestro/openspec-migration/issues"
+  },
+  "bin": {
+    "openspec-migration": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "openspec",
+    "migration",
+    "brownfield",
+    "claude-code"
+  ],
+  "license": "MIT"
+}
