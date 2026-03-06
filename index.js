@@ -287,13 +287,13 @@ rules:
 // ─── 4. Skill: migrate-to-openspec ───────────────────────────────────────────
 log.step("Skill — /migrate-to-openspec (brownfield migration)");
 
-// The skill files are bundled alongside this script in ../skills/
+// The skill files are bundled alongside this script at root level
 import { fileURLToPath } from "url";
 import { cpSync } from "fs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
-const skillSrc = join(__dirname, "..", "skills", "migrate-to-openspec");
+const skillSrc = join(__dirname, "migrate-to-openspec");
 const skillDst = join(TARGET_DIR, ".claude", "skills", "migrate-to-openspec");
 
 if (existsSync(skillDst)) {

@@ -87,7 +87,7 @@ See `openspec/MIGRATION_REPORT.md` for a summary of what was created and what ne
 git clone <this-repo>
 cd openspec-migration
 npm install
-node src/index.js ./target-project
+node index.js ./target-project
 ```
 
 ## Publish to npm (optional)
